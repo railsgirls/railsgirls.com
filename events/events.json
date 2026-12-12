@@ -1,6 +1,14 @@
 {
   "events": [
     {
+      "location": "Osaka, Japan",
+      "writtenDate": "February 26th - 27th, 2027",
+      "startDate": "2027-02-26",
+      "endDate": "2027-02-27",
+      "imageUrl": "/images/osaka/rg-osaka7th.png",
+      "eventUrl": "/osaka.html"
+    },
+    {
       "location": "Okinawa, Japan",
       "writtenDate": "January 8th - 9th, 2027",
       "startDate": "2027-01-08",
