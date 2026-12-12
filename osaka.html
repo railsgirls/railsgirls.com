@@ -1,458 +1,469 @@
 <!doctype html>
-<html lang="en" xmlns="http://www.w3.org/1999/html">
-  <head>
+<html lang="ja" xmlns="http://www.w3.org/1999/html">
+<head>
     <meta charset="utf-8">
 
     <!--  Add your city name, dates and year.  -->
-
-    <title>Osaka 21st-22nd June 2019</title>
+    <title>Osaka, 26th, 27th February 2027</title>
 
     <!--  Write a metatext. This is what will show on the Facebook page and for instance search engines. -->
 
-    <meta name="description" content="Rails Girls goes Osaka 21st-22nd June: join the two-day crash-course to the exciting world of building web applications with Ruby on Rails.">
+    <meta name="viewport" content="width=device-width">
+    <meta name="description" content="Rails Girls goes Osaka, 26th & 27th February: join the two-day crash-course to the exciting world of building web applications with Ruby on Rails.">
     <meta name="author" content="Rails Girls">
-
     <link rel="shortcut icon" href="/favicon.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/japan.css">
+    <link rel="stylesheet" href="./css/jp-responsive.css">
+    <style>
+        .osaka-partners-list {
+            gap: 44px 34px;
+            justify-content: center;
+        }
+        .osaka-partners-list .partner:empty {
+            display: none;
+        }
+        .osaka-feature-list {
+            justify-content: center;
+        }
+        .osaka-feature-list .feature {
+            flex-grow: 0;
+        }
+        #promo {
+            margin-bottom: 48px;
+        }
+        #promo .event-logo {
+            text-align: center;
+        }
+        #promo .event-logo img {
+            max-width: 390px;
+        }
+        .application-link {
+            display: inline-block;
+            font-size: 22px;
+            font-weight: bold;
+            margin-top: 4px;
+        }
+        .day-schedule {
+            margin-bottom: 40px;
+        }
+        .faq h3 {
+            width: 100%;
+        }
+        @media (max-width: 1059px) {
+            .osaka-feature-list {
+                display: block;
+            }
+            .osaka-feature-list .feature {
+                width: 100%;
+            }
+            .osaka-partners-list .partner {
+                width: 325px;
+            }
+        }
+        @media (max-width: 743px) {
+            #promo .event-logo img {
+                max-width: 430px;
+            }
+            .osaka-partners-list .partner {
+                width: 100%;
+            }
+        }
+    </style>
 
-    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.4.4/jquery.min.js"></script>
-    <script type="text/javascript" src="main.js"></script>
-    <script type="text/javascript" src="https://apis.google.com/js/plusone.js"></script>
 
-    <meta property="og:image" content="https://railsgirls.com/images/railsgirls-sq.png"/>
+    <script type="text/javascript" src="./assets/js/jp-responsive.js" defer></script>
+
+    <script type="text/javascript" src="//use.typekit.net/nbs6fzt.js"></script>
+    <style type="text/css">.tk-expressway{font-family:"expressway",sans-serif;}</style>
+    <link rel="stylesheet" href="http://use.typekit.net/c/40007d/1w;expressway,2,NGc:F:i4,NGp:F:i7,N2r:F:n4,NGl:F:n6,NGn:F:n7/d?3bb2a6e53c9684ffdc9a9bf4185b2a627d237ba59c3d5cc9b5ca399d4ed47062bf0126571ca50ab6a338fba2a5f5d00c1e707fc7babc384ad6a0c38afab55f0eec246f6e8865cae9a7de5b7f99b6e6416be44691be6c64e8185a40b588748e875349df9f242c84f72c241e27aac6fc5e1b1c52889002ee483c56">
+    <script type="text/javascript">try{Typekit.load();}catch(e){}</script>
+
+    <meta property="og:url" content="https://railsgirls.com/osaka.html" />
+    <meta property="og:image" content="https://railsgirls.com/images/osaka/rg-osaka7th.png"/>
     <!--[if lt IE 9]>
     <script src="//html5shim.googlecode.com/svn/trunk/html5.js"></script>
     <![endif]-->
-  </head>
-  <body>
+</head>
+<body>
 
-    <header>
-      <div class="container_12">
+<header>
+    <div class="container_12" id="nav-for-pc">
         <a id="logo" href="/"><img src="images/railsgirls-logo.png" alt="Rails Girls" /></a>
         <nav>
-          <a href="./events.html">Events</a>
-          <a href="./materials.html">Materials</a>
-          <a href="./press.html">Press</a>
-          <a href="https://railsgirls.tumblr.com/">Blog</a>
-          <a href="https://guides.railsgirls.com">Guides</a>
+            <a href="./events.html">Events</a>
+            <a href="./materials.html">Materials</a>
+            <a href="./press.html">Press</a>
+            <a href="https://railsgirls.tumblr.com/">Blog</a>
+            <a href="https://guides.railsgirls.com">Guides</a>
         </nav>
-      </div>
-    </header>
+    </div>
 
-    <div id="container" class="container_12 page clearfix">
-      <div class="grid_12 omega alpha">
-        <div id="promo" class="osaka-6th">
-            <h1>Rails Girls Osaka
-                <small>21st-22th June 2019</small>
-            </h1>
-          <p>こんにちは世界！</p>
-          <p>Rails Girls が再び大阪にやってきます！二日間のワークショップの間に、Ruby on Railsのすてきな世界を体験してみませんか？ワークショップは無料です。</p>
-          <!-- <p>応募フォームを公開しました！<a href="https://railsgirls-osaka.doorkeeper.jp/events/72630">こちら</a>から応募してください。</p>  -->
-          <p>Hello world!</p>
-          <p>Rails Girls comes to Osaka! During the free two-day workshop we'll dive into the magical world of Ruby on Rails.</p>
-          <!-- <p>Apply now! <a href="https://railsgirls-osaka.doorkeeper.jp/events/72630">Applications</a> are open until the end of May.</p> -->
+    <div class="container_12" id="nav-for-mobile">
+        <a id="logo-mobile" href="/"><img src="images/railsgirls-logo.png" alt="Rails Girls" /></a>
 
-          <!--  Update the sharing texts.-->
-
-          <div id="share">
-            <div>
-              <div style="margin:0 15px 0 0;">
-                <a href="https://twitter.com/share" class="twitter-share-button" data-url="" data-text="Rails Girls Osaka 16-17th June 2018 - apply now!" data-count="horizontal" data-via="railsgirls" data-related="railsgirls">
-          Tweet</a>
-                <script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
-              </div>
-              <div id="fb-root" style=""></div>
-              <script src="http://connect.facebook.net/en_US/all.js#appId=156007477805811&amp;xfbml=1"></script>
-              <fb:like href="" layout="button_count" send="true" width="160" show_faces="false" font=""></fb:like>
-            </div>
-            <p></p>
-          </div>
+        <div id="toggle-nav-header">
+            <button id="toggle-nav-btn" type="button" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
         </div>
 
+        <nav id="toggle-nav">
+            <a href="./events.html">Events</a>
+            <a href="./materials.html">Materials</a>
+            <a href="./press.html">Press</a>
+            <a href="https://railsgirls.tumblr.com/">Blog</a>
+            <a href="https://guides.railsgirls.com">Guides</a>
+        </nav>
+    </div>
+</header>
+
+
+<!--  Change the header text. You can include a local hello or something else that brings context. Remember to mention the workshop is free. Remember to change to wufoo form link and dates. -->
+
+<div id="container" class="container_12 page clearfix">
+    <div class="grid_12 omega alpha">
+        <div id="promo" class="grid_12">
+            <div class="event-logo">
+                <img src="images/osaka/rg-osaka7th.png" alt="Rails Girls Osaka 7th">
+            </div>
+            <div class="overview">
+                <h1>Rails Girls Osaka 7th
+                    <small>26th, 27th February 2027</small>
+                </h1>
+                <p>こんにちは世界！</p>
+                <p>約7年ぶりに、7回目のRails Girls Osakaが開催されます！<br/>「プログラミングって難しそう」「自分には関係ないかも」そんなふうに思っていませんか？<br/>プログラミングをまったく知らなくても大丈夫。まずは知ること、触れてみることから始めてみませんか？</p>
+                <p>第7回Rails Girls Osakaでは、参加者を募集しています。<br/>2日間にわたる無料のワークショップです。初めての方も、どうぞお気軽にご参加ください！</p>
+                <p>Ruby on Railsの世界を体験しながら、プログラミングでものをつくる楽しさを一緒に見つけましょう！<br/>この2日間が、あなたにとって新しい世界への小さな一歩となりますように。</p>
+
+                <p><strong>参加お申し込みを開始しました。</strong><br/>
+                    <a class="application-link" href="https://railsgirls-osaka.doorkeeper.jp/events/200840" target="_blank">こちらからご応募ください</a></p>
+
+                <!--  Update the sharing texts.-->
+
+                <div id="share">
+                    <div>
+                        <div style="margin:0 15px 0 0;">
+                            <a href="https://twitter.com/share" class="twitter-share-button" data-url="https://railsgirls.com/osaka.html" data-text="Rails Girls Osaka 7th, 26th & 27th February 2027 - apply now!" data-count="horizontal" data-via="railsgirls" data-related="railsgirls">Tweet</a>
+                            <script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
+                        </div>
+
+                        <div id="fb-root"></div>
+                        <script src="http://connect.facebook.net/en_US/all.js#appId=156007477805811&amp;xfbml=1"></script>
+                        <fb:like href="https://railsgirls.com/osaka.html" layout="button_count" send="true" width="160" show_faces="false" font=""></fb:like>
+                    </div>
+                    <p><!-- margin workaround --></p>
+                </div>
+            </div>
+        </div>
 
         <!--  You can use here your own contact e-mail, or we can send you the e-mails from contact@! -->
 
-        <div class="grid_4 alpha feature">
-          <p><strong>概要</strong>　コーチに教えてもらいながらプログラムを設計して、プロトタイプを作り、コーディングします。</p>
-        </div>
-        <div class="grid_4 feature">
-          <p><strong>必要なもの</strong>　自分のノートパソコン、やる気とキラリと光るイマジネーションを持ってきてください！</p>
-        </div>
-        <div class="grid_4 omega feature">
-          <p>
-            <strong>コーチの募集を締め切らせていただきました。</strong>
-            
-            たくさんのご応募、ご協力、ありがとうございました。
-            
-            <!-- <strong>コーチとしてお手伝いいただける方を募集しています！</strong> -->
-            <!-- お手伝いいただける方は<a href="https://railsgirls-osaka.doorkeeper.jp/events/89801">こちら</a>からお申し込みをお願いいたします。-->
-            <!-- 申し込みページは、5月上旬に公開予定です。どうぞよろしくお願いいたします。 -->
-            
-          </p>
+        <div class="grid_12 osaka-feature-list">
+            <div class="grid_4 feature">
+                <p>
+                    <strong>概要</strong><br/>
+                    コーチに教えてもらいながらプログラムを設計して、プロトタイプを作り、コーディングします。
+                </p>
+            </div>
+            <div class="grid_4 feature">
+                <p>
+                    <strong>必要なもの</strong>
+                    <br/>・ノートパソコン
+                    <br/>・楽しみたい気持ちとほんのちょっとの好奇心
+                </p>
+            </div>
+            <div class="grid_4 omega feature">
+                <p>
+                    <strong>不要なもの</strong>
+                    <br/>・プログラミングの知識や経験
+                    <br/>・「私が参加して良いだろうか」という遠慮
+                    <br/>・プログラミングって難しそう・・・という先入観
+                </p>
+            </div>
         </div>
 
         <hr />
 
         <!--  Update the texts! -->
+        <div class="grid_12 event-description" id="event-description">
+            <div class="grid_5 side venue">
+                <h3>インフォメーション</h3>
+                <p>
+                    <strong>会場:</strong>
+                    <a href="https://ingage.co.jp/">株式会社インゲージ（INGAGE Inc.）</a><br>
+                    大阪府大阪市北区芝田一丁目14番8号 14階<br>
+                    <a href="https://maps.app.goo.gl/rjwdem6abxuZXRiy6">地図</a>
+                </p>
+            </div>
 
-        <div class="grid_6 alpha">
-          <h2>６月２１日　金曜日</h2>
-          <table id="schedule">
-            <tbody>
-              <tr>
-                <th>19:00 - 21:00</th>
-                <td>
-                  <h4>インストール・デー</h4>
-                  ご自分のノートパソコンをお持ちください。それぞれのパソコンにRubyとRailsをインストールし、Rubyプログラミングの最初の一歩をコーチとともに始めてみましょう。<br />
-                  インストールできている方は、この日は参加しなくても大丈夫です。
-                </td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="schedule grid_6" id="event-schedule">
+            <div class="day-schedule">
+                <h2>2027年2月26日 金曜日</h2>
+                <strong>タイムテーブルは変更の可能性があります。</strong>
+                <div class="plan">
+                    <div class="plan-time">19:00 - 21:00</div>
+                    <h4 class="plan-overview">インストール・デイ</h4>
+                    <div class="plan-descripion">
+                        まずは、参加者同士、お互いに知り合いになりましょう。ご自分のノートパソコンをお持ちください。
+                        それぞれのパソコンにRubyとRailsをインストールし、Rubyプログラミングの最初の一歩をコーチとともに始めてみましょう。
+                    </div>
+                </div>
+            </div>
 
-          <hr />
+            <div class="day-schedule">
+                <h2>2027年2月27日 土曜日</h2>
+                <strong>タイムテーブルは変更の可能性があります。</strong>
+                <div class="plan">
+                    <div class="plan-time">09:00 - 10:00</div>
+                    <h4 class="plan-overview">レジストレーション</h4>
+                    <div class="plan-descripion">
+                        金曜日にRuby on Railsのインストールトラブルがあれば、朝のうちに解決しておきましょう。
+                        金曜日にすべてうまく行ったひとは参加しなくてもOKです。09:30ごろからのんびりきてください。
+                    </div>
+                </div>
 
-          <h2>６月２２日　土曜日</h2>
-          <strong>タイムテーブルは予定のものです。</strong>
-          <table id="schedule">
-            <tbody>
-              <tr>
-                <th>9:00 - 10:00</th>
-                <td>
-                  <h4>レジストレーション</h4>
-                </td>
-              </tr>
-              <tr>
-                <th>10:00 - 10:30</th>
-                <td>
-                  <h4>オープニング</h4>
-                </td>
-              </tr>
-              <tr>
-                <th>10:30 - 11:00</th>
-                <td>
-                  <h4>座学</h4>
-                </td>
-              </tr>
-              <tr>
-                <th>11:00 - 12:30</th>
-                <td>
-                  <h4>ワークショップ</h4>
-                </td>
-              </tr>
-              <tr>
-                <th>12:30 - 13:30</th>
-                <td>
-                  <h4>ランチ</h4>
-                </td>
-              </tr>
-              <tr>
-                <th>13:30 - 14:00</th>
-                <td>
-                  <h4>ライトニングトークス１</h4>
-                </td>
-              </tr>
-              <tr>
-                <th>14:00 - 17:00</th>
-                <td>
-                  <h4>ワークショップ</h4>
-                </td>
-              </tr>
-              <tr>
-                <th>17:00 - 17:30</th>
-                <td>
-                  <h4>ライトニングトークス２</h4>
-                </td>
-              </tr>
-              <tr>
-                <th>18:00 - 20:00</th>
-                <td>
-                  <h4>アフター・パーティ</h4>
-                  参加者、コーチ、スタッフによるパーティです。ワークショップで聞き損ねたことやRubyやRailsのこと、ステップアップの方法など、コーチに気軽に質問してみましょう。
-                </td>
-              </tr>
-            </tbody>
-          </table>
+                <div class="plan">
+                    <div class="plan-time">10:00 - 10:30</div>
+                    <h4 class="plan-overview">開会</h4>
+                    <div class="plan-descripion">
+                        一日の流れの説明。オーガナイザーから一言。
+                    </div>
+                </div>
 
+                <div class="plan">
+                    <div class="plan-time">10:30 - 13:00</div>
+                    <h4 class="plan-overview">ワークショップ</h4>
+                    <div class="plan-descripion">
+                        はじめてのウェブアプリにトライしてみよう！
+                    </div>
+                </div>
+
+                <div class="plan">
+                    <div class="plan-time">13:00 - 14:00</div>
+                    <h4 class="plan-overview">ランチ</h4>
+                </div>
+
+                <div class="plan">
+                    <div class="plan-time">14:00 - 14:30</div>
+                    <h4 class="plan-overview">ライトニングトークス</h4>
+                </div>
+
+                <div class="plan">
+                    <div class="plan-time">14:30 - 18:00</div>
+                    <h4 class="plan-overview">ワークショップ</h4>
+                    <div class="plan-descripion">
+                        自分流のウェブアプリに変えてみよう！
+                    </div>
+                </div>
+
+                <div class="plan">
+                    <div class="plan-time">18:00 -</div>
+                    <h4 class="plan-overview">アフターパーティー & コーチLT</h4>
+                    <div class="plan-descripion">
+                        参加者、コーチ、スタッフによるパーティです。ワークショップで聞き損ねたことや
+                        RubyやRailsのこと、ステップアップの方法など、コーチに気軽に質問してみましょう。<br>
+                    </div>
+                </div>
+            </div>
         </div>
 
         <!--  These also, just update :) -->
 
+            <div class="grid_5 side faq">
+                <h3>FAQ</h3>
+                <p>
+                    <strong>参加費はどのくらいかかりますか？</strong><br/>
+                    無料です。申し込むときにはわくわくした気持ちだけあればいいです。
+                </p>
 
-        <div class="grid_5 push_1 omega side">
+                <p>
+                    <strong>どのような人が参加するのでしょうか？</strong><br/>
+                    コンピュータを使ったことがある女性ならだれでも参加できます。これまでに開催されたRails Girlsイベントには様々な年齢の女性がやってきました。ご自分のノートパソコンをお持ちください。
+                </p>
 
-          <h3>インフォメーション</h3>
-          <!--<p><strong>参加申し込みページは、5月上旬に公開予定です！</strong></p>-->
-          <!--
-          <p><strong><a href="https://railsgirls-osaka.doorkeeper.jp/events/89724">参加申し込みページ</a></strong>を公開しました！<br />
-            先着順の受付になります。参加をご希望される方はお早めのお申込みをお願いいたします。
-          </p>
-          -->
-           <p><strong>参加申し込みは締め切らせていただきました。たくさんのご応募ありがとうございました。参加者のみなさまには随時ご連絡いたしますのでお待ちください。</strong></p> 
-
-          <p><strong>会場:</strong>
-            サイボウズ大阪オフィス <a href="https://cybozu.co.jp/company/access/osaka/">地図</a><br/>
-            大阪府大阪市北区角田町8番1号 梅田阪急ビルオフィスタワー 35階<br/>
-          </p>
-
-          <h3>パートナー</h3>
-
-          <p>Rails Girls Osaka はすばらしいパートナーとの共同開催です。（順不同）</p>
-          
-          <p>
-            <a href="https://blog.cybozu.io" style="float:right; margin:0 0 0 0px; border:0;"><img src="images/cybozu_logo.png" alt="cybozu" width="150"></a>
-            <a href="https://blog.cybozu.io">サイボウズ株式会社</a><br />「チームワークあふれる社会を創る」という理念のもと、チームワークを支えるクラウドサービス「cybozu.com」を開発、運用しています。データセンター構築からフロントエンド開発までを自社で手がけているのが大きな特徴です。モブプログラミングなどの新しい開発手法や、在宅勤務などの柔軟な働き方にもチャレンジしています。 <br />
-          </p>
-          
-          <p>
-            <a href="https://www.ruby-dev.jp/" style="float:right; margin:0 0 0 15px; border:0;"><img src="images/Ruby_kaihatsu.jpg" alt="Ruby_kaihatsu" width="160"></a><a href="https://www.ruby-dev.jp/">Ruby開発</a>は、Ruby on Railsをコア技術とし、クラウドを利用したアジャイル開発により、継続的な機能改善/追加を得意とします。Rubyコミュニティへの積極的な支援、Rubyエンジニアの育成にも積極的に取り組んでいます。
-          </p>
-
-          <p>
-            <a href="http://www.a-tm.co.jp" style="float:right; margin:0 0 0 0px; border:0;"><img src="images/ateam-logo.png" alt="ateam" width="220"></a><a href="http://www.a-tm.co.jp">株式会社エイチーム</a>は、インターネット・モバイル端末をベースとしたコンシューマー向けサービスを主軸に、ゲーム・デジタルコンテンツの「エンターテインメント事業」と日常生活に密着した比較サイトや情報サイトの「ライフスタイルサポート事業」の企画・開発・運営を行なうベンチャー企業です。
-　　        </p> 
-          
-          <p>
-            <a href="http://agileware.jp/" style="float:right; margin:0 0 0 10px; border:0;"><img src="images/kyoto/agileware.jpg" alt="agileware" width="160"></a><a href="http://agileware.jp/">株式会社アジャイルウェア</a>がとても重視しているのは、従業員満足度です。完全フレックス制や在宅ワークも導入しているため、仕事と学業や育児などのプライベートとの両立も可能です。一人一人が安心して働ける環境を整えることで、好きなことや得意なことに打ち込めるよう支援しています。天満橋駅から徒歩1分のオフィスは明るく、開放的な雰囲気です。
-          </p>
-          
-          <!--
-          <p>
-            <a href="" style="float:right; margin:0 0 0 0px; border:0;"><img src="images/WAC_logo.jpg" alt="wac" width="200"></a>トレードグループは、卸売市場間の野菜取引や植物工場の運営、野菜のブランド化などの農 業ビジネスを通じて豊かな社会をつくる事業を推進しています。有志の女性社員で結成し た「女性農楽委員会」では、社会貢献、女性活躍推進、社内活性化をテーマに、女性ならで はの視点を活かして社内外で様々な活動に取り組んでいます。
-          </p>
-
-          <p>
-            <a href="http://oke-ya.com" style="float:right; margin:0 0 0 10px; border:0;"><img src="images/okeya-logo.png" alt="okeya" width="180"></a><a href="http://oke-ya.com">株式会社おけや</a> はかわいくて楽しいゲームを作りを通し皆様に喜んでもらうことで世界に貢献する企業を目指しています。
-          </p>
-
-          <p>
-            <a href="" style="float:right; margin:10 10 10 10px; border:0;"><img src="images/en-sam-ble_logo.png" alt="en-sam-ble" width="140"></a>エンサンブル株式会社は、「生活とITのつなぎ役」をキーワードに、世の中が便利で楽しくなるようなシステム開発のお手伝いをしています。また、もっといろいろな方々にIT使っていただきたいという思いから、初めてプログラミングをする方向けの勉強会を開催しています。
-          </p>
-          -->
-
-          <p>
-            <a href="https://jp.corp-sansan.com/" style="float:right; margin:0 0 0 15px; border:0;"><img src="images/japan/sansan_logo.jpg" alt="Sansan Inc." width="200"></a>
-            <a href="https://jp.corp-sansan.com/">Sansan株式会社</a>は、「出会いからイノベーションを生み出す」をミッションに掲げ、法人向け名刺管理サービス「Sansan」と個人向け名刺アプリ「Eight」を提供しています。「Eight」はRuby on Railsで開発しており、取り込んだ名刺から、いつでも活用できるあなただけのビジネスネットワークを構築することができます。Rails Girlsでの皆さんとの「出会い」を楽しみにしています。
-          </p>
-
-          <p>
-            <a href="https://smarthr.jp/" style="float:right; margin:0 0 0 15px; border:0;"><img src="images/smarthr.png" alt="SmartHR" width="200"></a>
-            <a href="https://smarthr.jp/">株式会社SmartHR</a>社会保険・労働保険それ自体はすばらしい制度ですが、手続きの不便さ、煩雑さ、わかりづらさは否めません。私たちはこのアナログな領域を、テクノロジーと創意工夫でもっとシンプル、かんたん、便利に変えていきます。 経営者は本業に、人事担当者は採用や制度づくりに集中でき、従業員はよりよい環境で安心して働くことができる社会を 私達は SmartHR で実現します。
-          </p>
-
-          <p>
-            <a href="https://medpeer.co.jp/" style="float:right; margin:0 0 0 15px; border:0;"><img src="images/japan/MedPeer_logo.png" alt="MedPeer" width="200"></a>
-            <a href="https://medpeer.co.jp/">メドピア</a>は現役医師が経営するヘルステックカンパニーです。国内医師の3人に1人が参加するコミュニティサイトで医師を支援すると共に、医師や管理栄養士のネットワークを活かして一般向けのヘルスケアサービスを展開しています。
-          </p>
-
-          <p>
-            <a href="https://esa.io/" style="float:right; margin:0 0 0 15px; border:0;"><img src="images/japan/esa.png" alt="esa.io" width="200"></a>
-            <a href="https://esa.io/">esa</a> は、「情報を育てる」をコンセプトに作られた、自律的なチームのための情報共有サービスです。日報や議事録、仕様書やマニュアル、アイデアの共有など様々な種類の情報共有に適しており、Markdownで書け
-る使い勝手のよいインターフェイスで、チームのより良いコラボレーションをサポートします。
-          </p>
-
-          <p>
-            <a href="https://aktsk.jp/" style="float:right; margin:0 0 0 15px; border:0;"><img src="images/japan/aktsk_log_yoko.png" alt="Akatsuki inc." width="200"></a>
-            <a href="https://aktsk.jp/">株式会社アカツキ</a>は、心が求める活動がみんなの幸せの原動力となる世界「A Heart Driven World.」をビジョンとして掲げ、エンターテインメントをグローバルに展開しています。 アカツキエンジニアは「テク
-ノロジーを活用して、人の感情をもっと豊かに動かし、ワクワクさせることができる」という信念のもとRubyなどのOSSを活用し、また積極的に貢献しています。
-          </p>
-
-          <p>
-            <a href="https://www.lmi.ne.jp/" style="float:right; margin:0 0 0 15px; border:0;"><img src="images/japan/lmi_logo.jpg" alt="Link and Motivation Inc." width="200"></a>
-            <a href="https://www.lmi.ne.jp/">リンクアンドモチベーション</a>は、世界初の「モチベーション」にフォーカスした企業です。これまでは組織人事コンサルティングや研修を提供する企業でしたが、これからは「すべての組織と個人の変革」に向けてテクノロジー企業に転換しようとしています。この第二創業期を共に創って頂けるエンジニア・プロダクトマネジャー・デザイナーの方々を積極募集しています。
-          </p>
-
-          <p>
-            <a href="http://github.co.jp/" style="float:right; margin:0 0 0 5px; border:0;"><img src="images/fukuoka/github.png" alt="GitHub" width="200"></a><a href="http://github.co.jp/">GitHub</a> はソフトウェアの共同開発をするための最高の環境を開発・提供しています。1000 万人以上のユーザーが友だち、同僚、クラスメートと、時にはまったく知らない人とでさえ、コードなどを共有して素晴らしいプロジェクトを行っています。
-          </p>
-
-          <p><a href="https://agile.esm.co.jp" style="float:right; margin:0 0 0 15px; border:0;"><img src="images/set-baseE_Y.png" alt="Eiwa System Management" width="150"></a>
-            私たち<a href="https://agile.esm.co.jp">永和システムマネジメント</a>は Ruby や Ruby on Railsを活用したアプリケーションをアジャイルに構築できる日本有数のソフトウェア受託企業です。私たちはお客さまの投資を最大化すべく研鑽を続けています。また、Rubyコミュニティの支援も2006年から積極的に行っています。</p>
-         
-          <p>
-            <a href="http://ruby-no-kai.org" style="float:right; margin:0 0 0 25px; border:0;"><img src="images/ruby-no-kai-long.png" alt="Nihon-Ruby-No-Kai" width="200"></a><a href="http://ruby-no-kai.org">日本Rubyの会</a>は、Rubyの利用者の支援とRuby(とRubyのライブラリ)開発者の支援を目的とした一般社団法人です。現在は、ドキュメントの整備や、イベントへの参加協力等を中心に活動しています。
-          </p>
-          
-          <hr/>
-
-          <h3>FAQ</h3>
-          <p><strong>参加費はどのくらいかかりますか？</strong>
-            無料です。申し込むときにはわくわくした気持ちだけあればいいです。
-          </p>
-          <p><strong>どのような人が参加するのでしょうか？</strong>
-            パソコンを使ったことがある女性（identity as woman）ならだれでも参加できます。
-            これまでに開催されたRails Girlsイベントには様々な年齢の女性がやってきました。
-            もし、18才未満の方が参加される場合は、申し込み時にその旨お伝えください。
-          </p>
-          <p><strong>男性も参加できますか？</strong>
-            参加できます。ただし、必ずウェブアプリを作りたがっている女性と一緒に参加してください。
-            申し込み人数が多い場合はお断りすることがありますので、ご了承ください。
-          </p>
-          <p> <strong>プログラミングの経験があります。手伝うことはできますか？</strong>
-            はい！ただ、今回のコーチ、スタッフの募集については締め切らせていただきました。次回開催のときには、どうぞよろしくお願いいたします。
-            <!-- はい！Rails Girls Osaka ではコーチとしてお手伝いしてくださる方を募集しています。
-            お手伝いいただける方は<a href="https://railsgirls-osaka.doorkeeper.jp/events/89801">こちら</a>からお申し込みをお願いいたします。--> 
-          </p>
-          <p><strong>お問い合わせ</strong><br />
-            こちらの <a href="https://railsgirls-osaka.doorkeeper.jp/contact/new">主催者にお問い合わせ</a>からお問い合わせ下さい。
-          </p>
+                <p>
+                    <strong>男性も参加できますか？</strong><br/>
+                    参加できます。ただし、必ずウェブアプリを作りたがっている女性と一緒に参加してください。申し込み人数が多い場合はお断りすることがあります。
+                </p>
+            </div>
         </div>
 
+        <hr />
+
+        <div class="grid_12 partners">
+            <h2 class="partners-header">パートナー</h2>
+            <div class="partners-lead">
+                <p>
+                    Rails Girls Osaka 7th は以下のすばらしいパートナーとの共同開催です。
+                </p>
+            </div>
+
+            <div class="grid_12 osaka-partners-list">
+                <!-- TODO: 会場スポンサーロゴ頂き次第追加 -->
+                <!-- <div class="partner"> -->
+                <!--     <div class="partner-logo"> -->
+                <!--         <a href="https://www.sakura.ad.jp/" target="_blank"><img src="images/okinawa/sakura-internet-logo.png?v=30th-anniversary" alt="さくらインターネット株式会社"></a> -->
+                <!--     </div> -->
+                <!--     <div class="partner-description"> -->
+                <!--         <a href="https://www.sakura.ad.jp/" target="_blank">さくらインターネット株式会社</a>は、クラウドやGPUサーバー、レンタルサーバーまで幅広いITインフラを提供する国産クラウドIT企業です。沖縄拠点「<a href="https://www.sakura.ad.jp/innobase/" target="_blank">SAKURA innobase Okinawa</a>」などの地域基盤やガバメントクラウド認定を通じ、安全で信頼できるインフラでビジネスの成長を支援します。 -->
+                <!--     </div> -->
+                <!-- </div> -->
+
+                <div class="partner">
+                    <div class="partner-logo">
+                        <a href="https://www.tokyodev.com/" target="_blank"><img src="images/japan/tokyodev_logo_horizontal_black_high_res.png" alt="TokyoDev株式会社"></a>
+                    </div>
+                    <div class="partner-description">
+                        <a href="https://www.tokyodev.com/" target="_blank">TokyoDev株式会社</a>は、オンライン求人掲示板やグローバルなメンバーが集うコミュニティを通じて、国内外に住むソフトウェア開発者の日本でのキャリアスタート・キャリアアップをサポートしています。
+                    </div>
+                </div>
+
+                <div class="partner">
+                    <div class="partner-logo">
+                        <a href="https://www.sonicgarden.jp/" target="_blank"><img src="images/sg_logo.png" alt="株式会社ソニックガーデン"></a>
+                    </div>
+                    <div class="partner-description">
+                        <a href="https://www.sonicgarden.jp/" target="_blank">株式会社ソニックガーデン</a>は、「いいコードと、生きていく」を理念に掲げるソフトウェア開発会社です。Railsを技術的な主軸とした「納品のない受託開発」というスタイルで、お客様と伴走しながらいいソフトウェアをつくるべく、日々コードを書いています。プログラミングは、学べば学ぶほど奥が深い、一生をかけて取り組むに値する仕事です。新しい一歩を踏み出す皆さんの挑戦が、楽しく、実りあるものになることを願っています。
+                    </div>
+                </div>
+
+                <!--
+                SUZURI support for Rails Girls Osaka 7th is not confirmed yet.
+                <div class="partner">
+                    <div class="partner-logo">
+                        <a href="http://pepabo.com/" target="_blank"><img src="images/japan/suzuri.png" alt="GMOペパボ株式会社"></a>
+                    </div>
+                    <div class="partner-description">
+                        <a href="http://pepabo.com/" target="_blank">GMOペパボ株式会社</a>は「もっとおもしろくできる」を企業理念に、自分だけのオリジナルグッズを手軽に作成・販売できる「<a href="https://suzuri.jp/" target="_blank">SUZURI</a>」や 国内最大のハンドメイドマーケット「<a href="https://minne.com/" target="_blank">minne</a>」など様々なサービスを提供しています。RubyやRailsを採用した開発環境で「いるだけで成長できる環境」をコンセプトにエンジニアの人材育成やコミュニティへの支援を積極的に行っています。
+                    </div>
+                </div>
+                -->
+
+                <div class="partner">
+                    <div class="partner-logo">
+                        <a href="https://www.pixiv.co.jp/" target="_blank"><img src="images/japan/pixiv.png" alt="ピクシブ株式会社"></a>
+                    </div>
+                    <div class="partner-description">
+                        <a href="https://www.pixiv.co.jp/" target="_blank">ピクシブ株式会社</a>は、世の中のクリエイターの方々に対して「創作活動やファンとのコミュニケーションを楽しんでもらいたい」「創作活動を支え、創作文化を刺激していきたい」、そんな想いで、世界中の人々の創作活動を支える事業を展開しています。
+                    </div>
+                </div>
+
+                <div class="partner">
+                    <div class="partner-logo">
+                        <a href="https://careers.bm-sms.co.jp/engineer" target="_blank"><img src="images/japan/SMS.png" alt="株式会社エス・エム・エス"></a>
+                    </div>
+                    <div class="partner-description">
+                        <a href="https://careers.bm-sms.co.jp/engineer" target="_blank">株式会社エス・エム・エス</a>は「高齢社会に適した情報インフラを構築することで人々の生活の質を向上し、社会に貢献し続ける」ことをミッションに掲げ、「高齢社会×情報」を切り口に40以上のサービスを展開しています。
+                        高齢社会に求められる領域を医療・介護・ヘルスケア・シニアライフと捉え、高齢社会で働く方や事業者の方、高齢者ご自身やそのご家族がイキイキと生活できるサポートを提供することで豊かな社会の実現を目指しています。
+                    </div>
+                </div>
+
+                <div class="partner">
+                    <div class="partner-logo">
+                        <a href="https://jobs.st.inc/engineer" target="_blank"><img src="images/japan/STORES.png" alt="STORES株式会社"></a>
+                    </div>
+                    <div class="partner-description">
+                        <a href="https://jobs.st.inc/engineer" target="_blank">STORES株式会社</a>は、「Just for Fun」をミッションに、こだわりや情熱、たのしみによって駆動される経済の発展に寄与することを目指しています。
+                        個人事業者から中規模企業まで店舗を運営する方々にむけて、ネットショップ開設・POSレジ・キャッシュレス決済・オンライン予約システム・店舗アプリ作成など、お店のデジタル化を総合的に支援するサービスを展開しています。
+                    </div>
+                </div>
+
+                <div class="partner">
+                    <div class="partner-logo">
+                        <a href="https://hello-world.smarthr.co.jp/" target="_blank"><img src="images/japan/SmartHR_Logo.png" alt="株式会社SmartHR"></a>
+                    </div>
+                    <div class="partner-description">
+                        <a href="https://hello-world.smarthr.co.jp/" target="_blank">SmartHR</a>は、人事・労務の業務効率化と、データ活用によるタレントマネジメントや組織のパフォーマンス向上を実現するクラウド人事労務ソフトです。
+                        労働にまつわる社会課題をなくし、誰もがその人らしく働ける社会の実現を目指し、働くすべての人の生産性向上を後押しします。私たちは、歴史に残る模範的なソフトウェアをつくる仲間を探しています。フルリモート勤務可能！
+                    </div>
+                </div>
+
+                <div class="partner">
+                    <div class="partner-logo">
+                        <a href="https://bootcamp.fjord.jp" target="_blank"><img src="images/japan/FjordBootCamp_RGB.png" alt="株式会社ロッカ"></a>
+                    </div>
+                    <div class="partner-description">
+                        <a href="https://bootcamp.fjord.jp" target="_blank">フィヨルドブートキャンプ</a>は、未経験からでも現場の即戦力になれるプログラミングスクールです。
+                        現役エンジニアや技術コミュニティで実績のあるメンターの指導のもと、プログラマーを目指すカリキュラムに取り組めます。開発現場と同じ進め方で取り組むチーム開発や、ポートフォリオとなるWebアプリ制作を通じて、業界で求められる力を磨けます。受講生・卒業生・現役プログラマーが交流し、学び続けられるコミュニティの場も提供しています。
+                    </div>
+                </div>
+
+                <div class="partner">
+                    <!-- レイアウトの関係で、partnerクラスのdivが3の倍数の個数になるようにしてください。 -->
+                </div>
+                <div class="partner">
+                    <!-- レイアウトの関係で、partnerクラスのdivが3の倍数の個数になるようにしてください。 -->
+                </div>
+            </div>
+        </div>
+
+        <hr />
 
         <!--  Update the team list       -->
-        <div class="coaches">
-          <hr />
-          <h2>Osaka team</h2>
+        <div class="grid_12 coaches">
+            <h2>Osaka team</h2>
 
-          <a href="https://twitter.com/ayatanet" class="grid_3" target="_blank">
-            Saki Shikichi <br> organizer
-          </a>
-          
-          <a href="https://twitter.com/satomicchy" class="grid_3" target="_blank">
-            Satomi Tsujita <br> coach staff
-          </a>
-          
-          <a href="https://twitter.com/ogomr" class="grid_3" target="_blank">
-            Takashi Ogomori </br> staff
-          </a>
-          
-          <a href="https://twitter.com/spring_aki" class="grid_3">
-            Aki </br> staff
-          </a>
-
-          <a href="https://twitter.com/urimaro" class="grid_3" target="_blank">
-            Goh Matsumoto </br> coach staff 
-          </a>
-
-          <a href="https://twitter.com/higaki" class="grid_3" target="_blank">
-            higaki <br> staff
-          </a>
-          
-          <a href="https://twitter.com/yalab" class="grid_3" target="_blank">
-            Atsushi Yoshida </br> coach
-          </a>
-
-          <a href="https://twitter.com/yamasy1549" class="grid_3" target="_blank">
-            yamasy1549 </br> coach
-          </a>
-
-          <a href="https://mobile.twitter.com/kazenomachi_" class="grid_3" target="_blank">
-            Nao Kubota </br> coach
-          </a>
-
-          <a href="https://twitter.com/smantani" class="grid_3" target="_blank">
-            まんたに </br> coach
-          </a>
-
-          <a href="https://twitter.com/yuki3738" class="grid_3" target="_blank">
-            yuki3738 </br> coach
-          </a>
-        
-          <a href="https://twitter.com/to_ueda" class="grid_3" target="_blank">
-            to_ueda</br> coach
-          </a>
-
-          <a href="https://twitter.com/horikiyo_osk" class="grid_3" target="_blank">
-            khori</br> coach
-          </a>
-
-          <a href="https://twitter.com/aki017" class="grid_3" target="_blank">
-            あっきー</br> coach
-          </a>
-
-          <a href="https://twitter.com/sanfrecce_osaka " class="grid_3" target="_blank">
-            Masatoshi Moritsuka</br> coach
-          </a>
-
-          <a href="https://twitter.com/yebis0942/" class="grid_3" target="_blank">
-            yebis0942</br> coach
-          </a>
-          
-          <a href="" class="grid_3" target="_blank">
-            Keishi Tanaka</br> coach
-          </a>
-
-          <a href="https://github.com/znz" class="grid_3" target="_blank">
-            znz</br> coach
-          </a>
-
-          <a href="https://twitter.com/chiastolite" class="grid_3" target="_blank">
-            Hiroyuki Morita</br> coach
-          </a>
-        
-          <a href="https://twitter.com/cuzic" class="grid_3" target="_blank">
-            cuzic</br> coach
-          </a>        
-        
-          <a href="https://twitter.com/kanizmb" class="grid_3" target="_blank">
-            カニ</br> staff
-         </a>
-
-          <a href="https://twitter.com/ekuni1192" class="grid_3" target="_blank">
-             Eri Kunieda</br> staff
-          </a>
-           
-          <!--
-          <a href="https://twitter.com/jnchito" class="grid_3">
-            伊藤淳一 </br> coach
-          </a>
-
-          
-
-          <a href="https://twitter.com/kazenomachi_dev" class="grid_3" target="_blank">
-            kazenomachi </br> coach
-          </a>
-
-          <a href="https://twitter.com/tanaka4410" class="grid_3" target="_blank">
-            Yoshito Tanaka </br> coach
-          </a>
-
-          <a href="https://twitter.com/yadaita" class="grid_3" target="_blank">
-            Keiko YADA </br> coach
-          </a>
-
-          <a href="https://twitter.com/chimame_rt" class="grid_3" target="_blank">
-            rito </br> coach
-          </a>
-
-          <a href="https://www.facebook.com/takashi.ogomori" class="grid_3" target="_blank">
-            ogom </br> coach
-          </a>
-
-          <a href="https://twitter.com/yasulab" class="grid_3" target="_blank">
-            yasulab </br> coach
-          </a>
-
-          <a href="https://twitter.com/sanfrecce_osaka" class="grid_3" target="_blank">
-            森塚真年 </br> coach
-          </a>
-
-          
-          -->
+            <div class="grid_3">
+                <a href="https://x.com/miyamagear" target="_blank">
+                  <img src="https://github.com/m-porun.png" class="coach-icon" />
+                  porun<br/>Organizer
+                </a>
+            </div>
+            <div class="grid_3">
+                <a href="https://github.com/Yamachan-r" target="_blank">
+                  <img src="https://github.com/Yamachan-r.png" class="coach-icon" />
+                  yama<br/>Organizer
+                </a>
+            </div>
+            <div class="grid_3">
+                <a href="https://twitter.com/atttsumi" target="_blank">
+                  <img src="https://github.com/attsumi.png" class="coach-icon" />
+                  Yuka Atsumi<br/>Designer<small>@atttsumi</small>
+                </a>
+            </div>
+            <div class="grid_3">
+                <a href="https://twitter.com/ogomr" target="_blank">
+                  <img src="https://github.com/ogom.png" class="coach-icon" />
+                  ogom<br/>Coach, Staff
+                </a>
+            </div>
+            <div class="grid_3">
+                <a href="https://twitter.com/emorima" target="_blank">
+                  <img src="http://www.gravatar.com/avatar/5c72a69ad460347a01aa05de9915c3e0" class="coach-icon" />
+                  Mayumi Emori<br/>Organizer<small>@emorima</small>
+                </a>
+            </div>
+            <div class="grid_3">
+                <a href="https://twitter.com/spring_aki" target="_blank">
+                  <img src="http://www.gravatar.com/avatar/81f2122b45f48829be4507bf972666e9" class="coach-icon" />
+                  Aki<br/>Organizer<small>@spring_aki</small>
+                </a>
+            </div>
+            k
         </div>
-
-      </div>
     </div>
+</div>
 
-    <!-- /content -->
+<!-- /content -->
 
-    <footer>
-      <p>2010-2019, Rails Girls. <a href="./press.html">Contact us</a> or follow us on <a href="https://twitter.com/railsgirls">Twitter</a> and <a href="https://www.facebook.com/railsgirls">Facebook</a></p>
-      <p class="slogan">Get excited and make things!</p>
-    </footer>
-
-    <script type="text/javascript">
-        var _gaq = _gaq || [];
-        _gaq.push(['_setAccount', 'UA-19631067-1']);
-        _gaq.push(['_trackPageview']);
-
-        (function() {
-          var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-          ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-          var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-        })();
-    </script>
-  </body>
+<footer>
+    <p>2010-2027, Rails Girls. <a href="./press.html">Contact us</a> or follow us on <a href="https://twitter.com/railsgirls">X(Twitter)</a> and <a href="https://www.facebook.com/railsgirls">Facebook</a></p>
+    <p class="slogan">Get excited and make things!</p>
+</footer>
+<script type="text/javascript">
+    var _gaq = _gaq || [];
+    _gaq.push(['_setAccount', 'UA-19631067-1']);
+    _gaq.push(['_trackPageview']);
+    (function() {
+        var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+        ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+    })();
+</script>
+</body>
 </html>
